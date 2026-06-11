@@ -1,0 +1,24 @@
+# Secrets
+.env
+*.env
+
+# Database (содержит данные клиентов / customer data)
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# PyInstaller build artifacts
+build/
+dist/
+*.spec.bak
